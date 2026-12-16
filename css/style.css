@@ -1,0 +1,127 @@
+﻿:root {
+  --primary-color: #1f4e5f;
+  --primary-color-dark: #173b48;
+  --accent-color: #a0522d;
+  --surface-color: #f4f8f9;
+  --text-color: #222222;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: var(--text-color);
+  background-color: #ffffff;
+  margin: 20px;
+  padding: 20px;
+  animation: page-fade-in 650ms ease-out both;
+}
+
+header {
+  text-align: center;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 20px;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+h2 {
+  color: var(--primary-color);
+}
+
+section {
+  margin: 20px 0;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+.contact-section {
+  max-width: 620px;
+  padding: 24px;
+  background-color: var(--surface-color);
+  border-radius: 12px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 10px;
+}
+
+.contact-form label {
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #b8c9ce;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.contact-form button {
+  justify-self: start;
+  margin-top: 6px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 6px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: var(--primary-color-dark);
+}
+
+.form-note {
+  margin: 2px 0 0;
+  color: #58666a;
+  font-size: 0.9rem;
+}
+
+@keyframes page-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; }
+}
+
+ul,
+ol {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 599px) {
+  ul,
+  ol {
+    grid-template-columns: 1fr;
+  }
+}
